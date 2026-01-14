@@ -1,0 +1,165 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chrisnen A. Fuentes | Student Profile</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Card */
+.profile-card {
+    width: 380px;
+    background: rgba(20, 20, 20, 0.9);
+    border-radius: 20px;
+    padding: 35px 25px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+    transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Profile Image */
+.profile-img {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    border: 4px solid #00eaff;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Name & Role */
+.profile-name {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.profile-role {
+    font-size: 14px;
+    color: #00eaff;
+    letter-spacing: 2px;
+    margin: 5px 0 20px;
+    text-transform: uppercase;
+}
+
+/* Info */
+.info-group {
+    margin-bottom: 15px;
+}
+
+.info-label {
+    font-size: 12px;
+    color: #aaaaaa;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.info-value {
+    font-size: 15px;
+    color: #ffffff;
+    margin-top: 5px;
+}
+
+/* About */
+.about-text {
+    font-size: 14px;
+    color: #dddddd;
+    line-height: 1.7;
+    margin-top: 10px;
+}
+
+/* Social */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 2px solid #00eaff;
+    color: #00eaff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    text-decoration: none; /* Added to remove underline */
+}
+
+.social-btn:hover {
+    background: #00eaff;
+    color: #000;
+}
+</style>
+</head>
+
+<body>
+
+<div class="profile-card">
+    <img src="https://scontent.fceb6-4.fna.fbcdn.net/v/t39.30808-6/482219868_1828394298002135_9026533323428048021_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeEgL-aVA68_koyKXUck0PSDPR-SM2ltdTQ9H5IzaW11NOfNsrspMyS6TrcrKsHGwigICtxu-4DRVq60LFArWSmv&_nc_ohc=1MAG2On43gEQ7kNvwFooty5&_nc_oc=AdkDpBxH1JEQvy0oRiZfs6tIw5ipD9FHDpqlOqt7B56anniBsdyEoGsEDSAaJUc6tj8&_nc_zt=23&_nc_ht=scontent.fceb6-4.fna&_nc_gid=qDP0W3j85Gdh9QDN7P1BQg&oh=00_AfpC4q-9k0kx0OyjTDKyx0oWcv9CmGCEz8HLXrY5i_Vpsw&oe=696D2C0F"
+         alt="Chrisnen A. Fuentes" class="profile-img">
+
+    <div class="profile-name">Chrisnen A. Fuentes</div>
+    <div class="profile-role">BSIT Student</div>
+
+    <div class="info-group">
+        <div class="info-label">Course</div>
+        <div class="info-value">BS Information Technology</div>
+    </div>
+
+    <div class="info-group">
+        <div class="info-label">School</div>
+        <div class="info-value">ACLC College of Mandaue</div>
+    </div>
+
+    <div class="info-group">
+        <div class="info-label">Email</div>
+        <div class="info-value">ChrisnenFuentes@email.com</div>
+    </div>
+
+    <div class="info-group">
+        <div class="info-label">About Me</div>
+        <div class="about-text">
+    I am a dedicated 3rd year BS Information Technology student at ACLC College of Mandaue.
+    I have a strong interest in computer networks, especially Cisco-based technologies,
+    and I enjoy learning how systems communicate securely and efficiently.
+    Alongside networking, I am developing my skills in web development using HTML, CSS,
+    PHP, and fundamental backend concepts. My goal is to grow into a competent IT
+    professional who can design, manage, and maintain reliable network and web solutions.
+        </div>
+    </div>
+
+    <div class="social-links">
+        <a href="#" class="social-btn" title="Facebook">F</a>
+        <a href="mailto:ChrisnenFuentes@email.com" class="social-btn" title="Email">@</a>
+        <a href="#" class="social-btn" title="GitHub">GH</a>
+    </div>
+</div>
+
+</body>
+</html>
